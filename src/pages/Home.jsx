@@ -1,0 +1,2 @@
+import React from 'react'
+export default function Home(){return(<div className="text-center"><h2 className="text-2xl font-bold">Welcome to React Vite App</h2><p className="mt-4 text-gray-700">This is the home page.</p></div>)}
